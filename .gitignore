@@ -1,0 +1,7 @@
+__pycache__
+.venb
+
+# Video files (full videos available on SwissTransfer)
+*.avi
+*.mp4
+*.mov
